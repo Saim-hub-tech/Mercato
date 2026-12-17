@@ -1,0 +1,6 @@
+{
+  "name": "Mercato",
+  "description": "A modern curated business shopping app with product catalog, search, cart, checkout, order history, and an admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
